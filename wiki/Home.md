@@ -1,4 +1,4 @@
-MiroMenu is an in-game outfit menu for Stellar Blade (PC). Press **F6** to change outfits, colors, body shape, camera, poses and faces.
+MiroMenu is an in-game outfit menu for Stellar Blade (PC). Press **F6** to change outfits, hairstyles, colors, body shape, camera, poses and faces.
 
 [![MiroMenu in the game](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/hero.jpg)](Using-the-Menu)
 
@@ -11,13 +11,15 @@ New here? Read the first two pages, in this order.
 | Page | What you learn |
 | --- | --- |
 | 1. [Install MiroMenu](Install-MiroMenu) | What to download and where to put it |
-| 2. [Using the menu](Using-the-Menu) | Opening the menu, the parts of the screen, all keys |
+| 2. [Using the menu](Using-the-Menu) | Opening the menu, outfits, hairstyles, all keys |
 | [Add outfits](Add-Outfits) | Installing outfit mods made for MiroMenu |
 | [CNS outfits](CNS-Outfits) | Showing the CNS outfits you already have |
 | [Outfit settings](Outfit-Settings) | Parts, body sliders, colors, materials, Reset |
 | [Camera, poses and faces](Camera-Poses-and-Faces) | Camera modes, focus, freeze, screenshots |
 | [Menu settings](Menu-Settings) | Menu size, colors of the menu, start options |
 | [Troubleshooting](Player-Troubleshooting) | When something does not work |
+
+Prefer a video? [Tour of the menu and its settings](https://github.com/Miroboku/MiroMenu/blob/main/videos/menu-tour.mp4) (2 min, captions, no sound).
 
 ## I make mods
 

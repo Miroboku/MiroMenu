@@ -1,5 +1,7 @@
 Open the menu, pick an outfit, close the menu. This page also lists every key.
 
+Prefer a video? [Tour of the menu and its settings](https://github.com/Miroboku/MiroMenu/blob/main/videos/menu-tour.mp4) (2 min, captions, no sound).
+
 ![The outfit list](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/menu-outfits.jpg)
 
 ## Wear an outfit
@@ -30,6 +32,25 @@ The normal game interface is hidden while the menu is open. It comes back when y
 3. Or click **Search by name** and type a part of the name.
 
 Search looks inside the category you picked. If an outfit is missing from the results, click **All**.
+
+## Change the hair
+
+![The In-game hair list](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/menu-hair.jpg)
+
+1. Open the **Outfits** tab and click the category **Hair**.
+2. Click a hairstyle. EVE wears it at once, with any outfit.
+3. To go back, click **Default Hair** at the top of the list.
+
+All 23 hairstyles of the game are here. Some of them come from the NieR and NIKKE DLCs, so they may not show without the DLC.
+
+Click the icon with sliders on a hairstyle to change it. Not every hairstyle has these settings:
+
+| Setting | Choices |
+|---|---|
+| **Hair color** | Color 1, Color 2, Color 3, Color 4 |
+| **Ponytail** | As in the game, Long, Short, Off |
+
+A long hairstyle can poke through the hood of an outfit. Pick a shorter one, or turn the ponytail off.
 
 ## Change an outfit
 

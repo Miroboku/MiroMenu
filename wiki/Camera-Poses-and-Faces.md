@@ -4,7 +4,7 @@ All of this is on the left side of the menu. **View** has **Camera**, **Pose** a
 
 ## Camera
 
-<!-- ![Camera modes and focus points](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/menu-camera.jpg) -->
+![Camera modes and focus points](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/menu-camera.jpg)
 
 1. Press **F6**.
 2. Click **Camera** on the left.
@@ -38,7 +38,7 @@ Default, Victory, Heart, Confident, Cutie, Kiss, Charm, Sweetie, Hush, Salute, C
 
 ## Face
 
-<!-- ![Faces](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/menu-face.jpg) -->
+![Faces](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/menu-face.jpg)
 
 1. Click **Face** on the left.
 2. Click a face. **Default** returns to the normal face.

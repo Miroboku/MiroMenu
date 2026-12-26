@@ -29,7 +29,7 @@ Open **Edit > Plugins**, search for each name and tick **Enabled**:
 
 You need both. If Unreal offers to restart now, you can wait until step 4.
 
-<!-- ![The two plugins in the Plugins window](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/ue-plugins.png) -->
+![The two plugins in the Plugins window](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/ue-plugins.png)
 
 ## 3. Turn on two packaging settings
 
@@ -38,7 +38,7 @@ Open **Edit > Project Settings > Packaging** and turn on:
 - **Use Io Store**
 - **Generate Chunks**
 
-<!-- ![Use Io Store and Generate Chunks in Project Settings](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/ue-packaging-settings.png) -->
+![Use Io Store and Generate Chunks in Project Settings](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/ue-packaging-settings.png)
 
 Without them Unreal does not make the separate `.pak`, `.ucas` and `.utoc` files of your mod.
 

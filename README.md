@@ -3,7 +3,7 @@
 # MiroMenu
 
 **An in-game outfit menu for Stellar Blade (PC).**
-Change outfits, colors, body shape, camera, poses and faces without leaving the game.
+Change outfits, hairstyles, colors, body shape, camera, poses and faces without leaving the game.
 
 [I want to play](https://github.com/Miroboku/MiroMenu/wiki/Install-MiroMenu) · [I make mods](https://github.com/Miroboku/MiroMenu/wiki/Modder-Overview) · [Wiki](https://github.com/Miroboku/MiroMenu/wiki)
 
@@ -23,6 +23,12 @@ Press **F6** in the game and the menu slides in. Every change shows on EVE right
 All outfits in one list, with covers, search by name and category tabs. One click puts an outfit on.
 
 ![The outfit list](images/menu-outfits.jpg)
+
+### Hair
+
+All 23 hairstyles of the game, to wear with any outfit. Many have four colors and a ponytail you can make long, short or hide.
+
+![The In-game hair list](images/menu-hair.jpg)
 
 ### Colors
 
@@ -45,6 +51,12 @@ What you can change depends on the outfit: hide a jacket, move a body slider, ma
 - **Tools:** freeze EVE, hide the interface and save a 4K screenshot to your Pictures folder.
 
 ![The Pose list on the left side of the screen](images/menu-pose.jpg)
+
+### Settings
+
+Accent color, menu size, background, camera distance, and switches for the ponytail and the folded sword that EVE wears as a hairpin.
+
+![The Settings tab](images/menu-settings.jpg)
 
 ## How it works
 
@@ -82,13 +94,13 @@ You fill in a form inside Unreal Engine. The Outfit Tool writes the description,
 
 ## Videos
 
-<!-- Menu tour: remove this comment when videos/menu-tour.mp4 is added.
-### Menu and settings tour
+### Menu and settings tour (2 min)
+
+Outfits, hair, colors, materials, settings, camera, poses and faces. With captions and no sound.
 
 [![Preview of the menu tour](images/menu-preview.webp)](videos/menu-tour.mp4)
 
 [Watch the menu tour](videos/menu-tour.mp4)
--->
 
 ### How to make an outfit mod (3 min)
 
