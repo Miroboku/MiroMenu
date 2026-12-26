@@ -1,0 +1,60 @@
+Open the menu, pick an outfit, close the menu. This page also lists every key.
+
+![The outfit list](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/menu-outfits.jpg)
+
+## Wear an outfit
+
+1. Load a save.
+2. Press **F6**.
+3. Click an outfit. EVE puts it on at once.
+4. Press **F6** again to close the menu.
+
+The outfit you wear has the word **Equipped** on its card. To go back to the normal look of the game, click **Default Nano Suit** at the top of the list.
+
+## What is where
+
+| Place | What you find there |
+|---|---|
+| Right side, top | The tabs **Outfits** and **Settings** |
+| Right side, below | Search, categories and the outfit list |
+| Left side, **View** | **Camera**, **Pose** and **Face** |
+| Left side, **Tools** | **Freeze** and **Screenshot** |
+| Bottom right | The most useful keys |
+
+The normal game interface is hidden while the menu is open. It comes back when you close the menu.
+
+## Find an outfit
+
+1. Open the **Outfits** tab.
+2. Click a category: **All**, **Suits**, **Bikini**, **Hair** or **Accessories**.
+3. Or click **Search by name** and type a part of the name.
+
+Search looks inside the category you picked. If an outfit is missing from the results, click **All**.
+
+## Change an outfit
+
+Click the icon with sliders on the right side of an outfit card. See [[Outfit settings|Outfit-Settings]].
+
+## All keys
+
+These keys work while the menu is open. Only **F6** also works while it is closed. Press **H** to see this list in the game.
+
+| Key | What it does |
+|---|---|
+| F6 | Open or close the menu |
+| H | Show or hide the hints |
+| C | Next camera mode |
+| F | Next focus point |
+| G | Freeze or animate EVE |
+| U | Hide or show the menu interface |
+| P | Take a screenshot without the interface |
+| Hold right mouse button and move | Turn the camera |
+| Mouse wheel | Zoom, or scroll the list under the cursor |
+| W A S D | Move the free camera |
+| Q / E | Move the free camera down / up |
+| Left / Right arrow | Switch the menu tabs |
+| Left mouse button | Select, drag sliders and the scrollbar |
+
+While you type in the search field, H, G, U and P are letters, not shortcuts.
+
+**Next:** [[Outfit settings|Outfit-Settings]] or [[Camera, poses and faces|Camera-Poses-and-Faces]]
