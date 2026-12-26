@@ -36,6 +36,7 @@ Which version of MiroMenu to name:
 | Parts, colors, sliders, shape keys, options | 0.17.0 |
 | The same, with recolors in the Colors tab | 0.17.1 |
 | Parts that hide skin or set shape keys | 0.18.0 |
+| Several Color or Slider rows with the same label that work as one | 0.19.0 |
 
 Your mod does not need UE4SS.
 

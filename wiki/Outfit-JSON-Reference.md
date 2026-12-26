@@ -87,6 +87,8 @@ Lists of one family have the same length and the same order: the third label bel
 | `VarStart`, `VarCount` | Where the choices of each group begin in the next two lists, and how many there are |
 | `VarNames`, `VarAssets` | The choices of all groups, one after another. An empty asset is the original look |
 
+Color entries with the same text in `ColorLabels` show as one row and change together. The same is true for `ScalarLabels`. Needs 0.19.0.
+
 ### PartLinks
 
 One text for each part, with entries separated by `;`:

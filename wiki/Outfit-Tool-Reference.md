@@ -51,6 +51,10 @@ This page describes MiroMenu Outfit Tool 1.2. Open it with **Window > MiroMenu O
 
 Double-click a cell to change it. **Enter** keeps the change and ticks the row; **Esc** cancels.
 
+### One row for several materials
+
+Give several **Color** rows the same label, for example `Fur color`, and players see one row that changes all of them together. The same works for **Slider** rows. Use the same default, minimum and maximum in all of them. This needs MiroMenu 0.19.0 or newer; older versions show each row on its own.
+
 ### Finding a row
 
 - The list shows **All**, **Used**, **Part**, **Color**, **Slider** or **Shape** rows.

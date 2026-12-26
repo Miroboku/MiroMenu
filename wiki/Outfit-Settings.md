@@ -49,6 +49,8 @@ Some outfits have ready versions made by the author. They look like a slider wit
 1. Find the row in **Colors** (or in **Outfit** or **Material**).
 2. Drag the slider until you see the name you want.
 
+![A ready recolor called Blue](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/menu-recolor.jpg)
+
 ## Change the surface
 
 ![The Material tab](https://raw.githubusercontent.com/Miroboku/MiroMenu/main/images/menu-material.jpg)
