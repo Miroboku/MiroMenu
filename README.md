@@ -48,7 +48,8 @@ What you can change depends on the outfit: hide a jacket, move a body slider, ma
 
 - **Camera:** Front, Orbit and Free modes, with focus on the body, head, chest, hips, legs or feet.
 - **Pose and Face:** 17 poses and 21 faces, plus the default ones.
-- **Tools:** freeze EVE, hide the interface and save a 4K screenshot to your Pictures folder.
+- **Tools:** freeze EVE and hide the interface.
+- **Screenshots:** eight ready presets, or your own resolution (up to 8K), quality and part of the screen.
 
 ![The Pose list on the left side of the screen](images/menu-pose.jpg)
 

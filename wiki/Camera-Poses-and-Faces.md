@@ -1,4 +1,4 @@
-Look at EVE from any side, give her a pose and a face, and take a 4K screenshot.
+Look at EVE from any side, give her a pose and a face, and take screenshots up to 8K.
 
 All of this is on the left side of the menu. **View** has **Camera**, **Pose** and **Face**. **Tools** has **Freeze** and **Screenshot**.
 
@@ -55,11 +55,59 @@ Click **Freeze** or press **G** to stop EVE in the middle of a movement. Press i
 
 ## Screenshot
 
-1. Set up the camera, the pose and the face.
-2. Click **Screenshot** or press **P**.
-3. Wait two or three seconds for the message **Screenshot saved**.
+**The quick way:** set up the camera, the pose and the face, then press **P**. The menu is not in the picture.
 
-The menu is not in the picture. The picture is 3840 x 2160 and goes to the **Pictures** folder of your Windows user. Its name starts with `MiroMenu_`, followed by the date and time. The message shows the exact folder.
+P uses the settings you chose in the **Screenshot** panel. MiroMenu remembers them, also after you restart the game.
+
+### Open the panel
+
+Click **Screenshot** on the left side. The outfit list slides away, so you see the whole scene. To bring it back, click **Screenshot** again, or open **Camera**, **Pose** or **Face**.
+
+The panel has two tabs: **Presets** for ready settings and **Pro** for your own.
+
+### Presets
+
+1. Click a preset.
+2. Click **Take screenshot** or press **P**.
+
+| Preset | Good for |
+|---|---|
+| **4K** | Most pictures |
+| **Quick** | A fast picture in the size of your game window |
+| **Best quality** | 4K with the smoothest edges (High quality) |
+| **8K** | The largest picture |
+| **Portrait 4:5** | EVE from head to toe, social media posts |
+| **Square 1:1** | Covers and avatars |
+| **Phone 9:16** | Phone wallpapers and stories |
+| **Cinema 21:9** | Wide scenes |
+
+### Pro
+
+| Setting | Choices |
+|---|---|
+| **Resolution** | **Screen** (the size of your game window), **2K**, **4K** or **8K** |
+| **Quality** | **Standard**, or **High**: the game draws the picture twice as large, then makes it smaller, so edges are smoother. High works up to 4K |
+| **Area** | **Full screen**, **Own frame**, or a fixed shape: **4:5**, **1:1**, **9:16**, **21:9** |
+
+The panel shows the final size of the picture in pixels.
+
+### Choose the part of the screen
+
+1. In **Pro**, pick **Own frame** or a fixed shape.
+2. Click **Move and resize frame**. The menu goes away and the frame stays.
+3. Drag the frame to move it. Drag a corner to make it larger or smaller.
+4. Press **Enter** or click **Done**.
+5. Press **P**.
+
+Only the part inside the frame is saved.
+
+### Where the pictures are
+
+Wait a few seconds for the message **Screenshot saved**. The picture goes to the **Pictures** folder of your Windows user. The message shows the exact folder.
+
+8K and High need more video memory and more time. If the game slows down or the picture fails, use **4K** with **Standard**.
+
+### Other programs
 
 To record a video or use another screenshot program, press **U**: the menu interface disappears. Press **U** again to bring it back.
 

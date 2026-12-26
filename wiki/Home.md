@@ -15,7 +15,7 @@ New here? Read the first two pages, in this order.
 | [Add outfits](Add-Outfits) | Installing outfit mods made for MiroMenu |
 | [CNS outfits](CNS-Outfits) | Showing the CNS outfits you already have |
 | [Outfit settings](Outfit-Settings) | Parts, body sliders, colors, materials, Reset |
-| [Camera, poses and faces](Camera-Poses-and-Faces) | Camera modes, focus, freeze, screenshots |
+| [Camera, poses and faces](Camera-Poses-and-Faces) | Camera modes, focus, freeze, screenshots up to 8K |
 | [Menu settings](Menu-Settings) | Menu size, colors of the menu, start options |
 | [Troubleshooting](Player-Troubleshooting) | When something does not work |
 

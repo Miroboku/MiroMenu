@@ -38,6 +38,9 @@ Find your problem in the first column.
 | Problem | What to do |
 |---|---|
 | I cannot find the picture | It is in the **Pictures** folder of your Windows user. The message after the screenshot and the hints (**H**) show the path |
+| Only a part of the screen is saved | A frame is on. In **Screenshot**, pick the preset **4K**, or **Pro** > **Area** > **Full screen** |
+| The outfit list is gone | The Screenshot panel is open. Click **Screenshot** again |
+| 8K or High is slow or fails | Use **4K** with **Standard**. Large pictures need more video memory |
 
 ## Known limits
 

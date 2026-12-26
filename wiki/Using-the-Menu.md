@@ -68,7 +68,7 @@ These keys work while the menu is open. Only **F6** also works while it is close
 | F | Next focus point |
 | G | Freeze or animate EVE |
 | U | Hide or show the menu interface |
-| P | Take a screenshot without the interface |
+| P | Take a screenshot without the interface, with the settings from the **Screenshot** panel |
 | Hold right mouse button and move | Turn the camera |
 | Mouse wheel | Zoom, or scroll the list under the cursor |
 | W A S D | Move the free camera |
